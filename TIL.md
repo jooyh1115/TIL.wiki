@@ -35,22 +35,22 @@
 ## str5 # 위에서 만든 str5 chr [1:4] "Hello!" "World" "is" "good!"
 ## paste(str5, collapse=",")
 
-### paste Help
-### Description
-### Concatenate vectors after converting to character.
+# 03-3 함수 꾸러미, "패키지" 이해하기
+## install.packages("ggplot2") #ggplot2 패키지 설치
+## library(ggplot2) #ggplot2 패키지 로딩
+## x <- c("a", "a", "b", "c") #문자로 구성된 변수 생성
+## qplot(x) #빈도막대그래프 출력
+## #기본제공 데이터셋 mpg 활용, 빈도막대그래프 출력 p.75,
+## qplot(data=mpg, x=hwy) #x축 hwy, y축은 그 빈도
+## qplot(data=mpg, x=cty) #x축 cty, y축은 그 빈도
+## qplot(data=mpg, x=drv, y=hwy) #x축 dry, y축 hwy
+## qplot(data=mpg, x=drv, y=hwy, geom="line") #x축 dry, y축 hwy, 선 그래프
+## qplot(data=mpg, x=drv, y=hwy, geom="boxplot") #x축 dry, y축 hwy, 상자 그래프
+## qplot(data=mpg, x=drv, y=hwy, geom="boxplot", colour=drv) #x축 dry, y축 hwy, 상자 그래프, drv별 색 표현
 
-### Usage
-### paste (..., sep = " ", collapse = NULL, recycle0 = FALSE)
-### paste0(...,            collapse = NULL, recycle0 = FALSE)
-### Arguments
-### ...	
-### one or more R objects, to be converted to character vectors.
-
-### sep	
-### a character string to separate the terms. Not NA_character_.
-
-### collapse	
-### an optional character string to separate the results. Not NA_character_.
-
-### recycle0	
-### logical indicating if zero-length character arguments should lead to the zero-length character(0) after the sep-phase (which turns into "" in the collapse-phase, i.e., when collapse is not NULL).
+### # 예제(p.77)
+### score <- c(80, 60, 70, 50, 90)
+### score
+### mean(score)
+### mean_score <- mean(score)
+### mean_score
