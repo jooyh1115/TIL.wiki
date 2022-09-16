@@ -4,53 +4,53 @@
 
 # 03-1 변하는 수, '변수'이해하기
 
-# 여러 값으로 구성된 변수 만들기( c, seq, by )
-var1 <- c(1, 2, 5, 7, 8) ; 숫자 5개로 구성된 var1 변수 생성 -> c()
-var2 <- c(1:5) ; 1~5까지 연속된 값으로 var2 변수 생성 -> 결과 int [1:5] 1 2 3 4 5
-var3 <- seq(1,5) ; 1~5까지 연속 값으로 var3 생성 -> seq() 결과 int [1:5] 1 2 3 4 5
-var4 <- seq(1,10,by=2) ; 1~10까지, 2간격 연속 값으로 var4 생성 -> 결과 num [1:5] 1 3 5 7 9
-var5 <- seq(1,10,by=3) ; 1~10까지, 3간격 연속 값으로 var5 생성 -> 결과 num [1:4] 1 4 7 10
-var5 <- seq(1,11,by=3) ; 1~11까지, 3간격 연속 값으로 var5 생성 -> 결과 num [1:4] 1 4 7 10
-var5 <- seq(1,11,by=3) ; 1~13까지, 3간격 연속 값으로 var5 생성 -> 결과 num [1:5] 1 4 7 10 13
+1. 여러 값으로 구성된 변수 만들기( c, seq, by )
+* var1 <- c(1, 2, 5, 7, 8) ; 숫자 5개로 구성된 var1 변수 생성 -> c()
+* var2 <- c(1:5) ; 1~5까지 연속된 값으로 var2 변수 생성 -> 결과 int [1:5] 1 2 3 4 5
+* var3 <- seq(1,5) ; 1~5까지 연속 값으로 var3 생성 -> seq() 결과 int [1:5] 1 2 3 4 5
+* var4 <- seq(1,10,by=2) ; 1~10까지, 2간격 연속 값으로 var4 생성 -> 결과 num [1:5] 1 3 5 7 9
+* var5 <- seq(1,10,by=3) ; 1~10까지, 3간격 연속 값으로 var5 생성 -> 결과 num [1:4] 1 4 7 10
+* var5 <- seq(1,11,by=3) ; 1~11까지, 3간격 연속 값으로 var5 생성 -> 결과 num [1:4] 1 4 7 10
+* var5 <- seq(1,11,by=3) ; 1~13까지, 3간격 연속 값으로 var5 생성 -> 결과 num [1:5] 1 4 7 10 13
 
-## 변수 연산 ( 변수에 숫자 일괄 계산, 변수+변수 계산 가능 )
-## var1 + 1 ; var1 1 2 5 7 8 ->   3  4  7  9 10 로 연산, 단 var1이 변하지는 않음
-## var6 = var1 + var2 ; var1 {num 1 2 5 7 8} + var2 {int [1:5] 1 2 3 4 5} -> var6 num [1:5] 2 4 8 11 13
+2. 변수 연산 ( 변수에 숫자 일괄 계산, 변수+변수 계산 가능 )
+* var1 + 1 ; var1 1 2 5 7 8 ->   3  4  7  9 10 로 연산, 단 var1이 변하지는 않음
+* var6 = var1 + var2 ; var1 {num 1 2 5 7 8} + var2 {int [1:5] 1 2 3 4 5} -> var6 num [1:5] 2 4 8 11 13
 
-# 문자로 된 변수 만들기(str, " " 처리)
-## str1 <- "a" #글자 하나
-## str2 <- "text" #여러 글자
-## str3 <- "Hello World!" #여러 단어
-## str4 <- c("a","b","c") # c() 로 여러 개 데이터 저장 가능 -> chr [1:3] "a" "b" "c"
-## str5 <- c("Hello!", "World", "is", "good!") -> chr [1:4] "Hello!" "World" "is" "good!"
-## *문자 변수는 연산 불가, 문자처리기능을 갖는 함수 이용해야 한다.
+3. 문자로 된 변수 만들기(str, " " 처리)
+* str1 <- "a" #글자 하나
+* str2 <- "text" #여러 글자
+* str3 <- "Hello World!" #여러 단어
+* str4 <- c("a","b","c") # c() 로 여러 개 데이터 저장 가능 -> chr [1:3] "a" "b" "c"
+* str5 <- c("Hello!", "World", "is", "good!") -> chr [1:4] "Hello!" "World" "is" "good!"
+* 문자 변수는 연산 불가, 문자처리기능을 갖는 함수 이용해야 한다.
 
 # 03-2 마술 상자 같은 '함수' 이해하기
 
-## 숫자를 다루는 함수 이용하기
-## x <- c(1,2,3) 숫자형 변수 생성 
-## mean(x), max(x), min(x) #함수적용 (평균, 최대값, 최소값)
+1. 숫자를 다루는 함수 이용하기
+* x <- c(1,2,3) 숫자형 변수 생성 
+* mean(x), max(x), min(x) #함수적용 (평균, 최대값, 최소값)
 
-## 문자를 다루는 함수 이용하기
-## str5 # 위에서 만든 str5 chr [1:4] "Hello!" "World" "is" "good!"
-## paste(str5, collapse=",")
+2. 문자를 다루는 함수 이용하기
+* str5 # 위에서 만든 str5 chr [1:4] "Hello!" "World" "is" "good!"
+* paste(str5, collapse=",")
 
 # 03-3 함수 꾸러미, "패키지" 이해하기
-## install.packages("ggplot2") #ggplot2 패키지 설치
-## library(ggplot2) #ggplot2 패키지 로딩
-## x <- c("a", "a", "b", "c") #문자로 구성된 변수 생성
-## qplot(x) #빈도막대그래프 출력
-## #기본제공 데이터셋 mpg 활용, 빈도막대그래프 출력 p.75,
-## qplot(data=mpg, x=hwy) #x축 hwy, y축은 그 빈도
-## qplot(data=mpg, x=cty) #x축 cty, y축은 그 빈도
-## qplot(data=mpg, x=drv, y=hwy) #x축 dry, y축 hwy
-## qplot(data=mpg, x=drv, y=hwy, geom="line") #x축 dry, y축 hwy, 선 그래프
-## qplot(data=mpg, x=drv, y=hwy, geom="boxplot") #x축 dry, y축 hwy, 상자 그래프
-## qplot(data=mpg, x=drv, y=hwy, geom="boxplot", colour=drv) #x축 dry, y축 hwy, 상자 그래프, drv별 색 표현
+* install.packages("ggplot2") #ggplot2 패키지 설치
+* library(ggplot2) #ggplot2 패키지 로딩
+* x <- c("a", "a", "b", "c") #문자로 구성된 변수 생성
+* qplot(x) #빈도막대그래프 출력
+* *기본제공 데이터셋 mpg 활용, 빈도막대그래프 출력 p.75,
+* qplot(data=mpg, x=hwy) #x축 hwy, y축은 그 빈도
+* qplot(data=mpg, x=cty) #x축 cty, y축은 그 빈도
+* qplot(data=mpg, x=drv, y=hwy) #x축 dry, y축 hwy
+* qplot(data=mpg, x=drv, y=hwy, geom="line") #x축 dry, y축 hwy, 선 그래프
+* qplot(data=mpg, x=drv, y=hwy, geom="boxplot") #x축 dry, y축 hwy, 상자 그래프
+* qplot(data=mpg, x=drv, y=hwy, geom="boxplot", colour=drv) #x축 dry, y축 hwy, 상자 그래프, drv별 색 표현
 
-### # 예제(p.77)
-### score <- c(80, 60, 70, 50, 90)
-### score
-### mean(score)
-### mean_score <- mean(score)
-### mean_score
+# 예제(p.77)
+* score <- c(80, 60, 70, 50, 90)
+* score
+* mean(score)
+* mean_score <- mean(score)
+* mean_score
