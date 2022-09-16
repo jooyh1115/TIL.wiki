@@ -35,3 +35,22 @@
 ## str5 # 위에서 만든 str5 chr [1:4] "Hello!" "World" "is" "good!"
 ## paste(str5, collapse=",")
 
+### paste Help
+### Description
+### Concatenate vectors after converting to character.
+
+### Usage
+### paste (..., sep = " ", collapse = NULL, recycle0 = FALSE)
+### paste0(...,            collapse = NULL, recycle0 = FALSE)
+### Arguments
+### ...	
+### one or more R objects, to be converted to character vectors.
+
+### sep	
+### a character string to separate the terms. Not NA_character_.
+
+### collapse	
+### an optional character string to separate the results. Not NA_character_.
+
+### recycle0	
+### logical indicating if zero-length character arguments should lead to the zero-length character(0) after the sep-phase (which turns into "" in the collapse-phase, i.e., when collapse is not NULL).
