@@ -63,15 +63,26 @@
  ; install.packages("readxl")
  ; library(readxl)
 3) 자료 불러오기
- 가)머리글행이 있는 경우
+ 가-1)엑셀 머리글행이 있는 경우
  ; df_exam <- read_excel("excel_exam.xlsx") # 엑셀 파일을 불러와 df_exam에 할당 ; 폴더에 같이 있을 때
  ; df_exam <- read_excel("C:/easy_r/excel_exam.xlsx") ; 특정 폴더 지정
- 나)머리글행이 있는 경우
+ 가-2)머리글행이 있는 경우
  ; df_exam_novar <- read_excel("excel_exam_novar.xlsx",col_names = F) # 머리글행 없는 경우, col_names = F 로 없음 표시
- 다)여러 시트인 경우
+ 가-3)여러 시트인 경우
  ; df_exam_sheet <- read_excel("excel_exam_sheet.xlsx", sheet=3) # 여러 시트인 경우 세번째 시트 호출
- 라)csv 파일 불러오기
+
+ 나)csv 파일 불러오기
  ; df_csv_exam <- read.csv("csv_exam.csv") 
  ; df_csv_exam <- read.csv("csv_exam.csv", stringsAsFactors = F) # 문자가 들어있는 파일 불러올 때는 stringsAsFactors
- 4) 자료 저장하기
+ 다)rds 형식 파일 불러오기
+ ; df_midterm <- readRDS("df_midterm.rds") #rds형식 data frame 불러오기
+ 라)rda 형식 파일 불러오기
+ ; load("df_midterm.rda")
  
+ 4) 자료 저장하기
+ ; write.csv(df_midterm, file="df_midterm.csv") #csv로 저장하기
+ ; saveRDS(df_midterm, file="df_midterm.rds") #rds로 저장하기
+ ; save(df_midterm, file="df_midterm.rda") #rda로 저장하기
+
+ 5) data frame 삭제하기 rm
+ ; rm(df_midterm) # rm -> data frame 삭제
