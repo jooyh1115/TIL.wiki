@@ -54,3 +54,24 @@
 * mean(score)
 * mean_score <- mean(score)
 * mean_score
+
+# 22.9.19 Do it! R - Data Analysis
+
+1) 엑셀 파일 삽입 : 프로젝트 폴더에 xls 파일 복사
+ ; esay_r 프로젝트 폴더
+2) readxl 패키지 설치하고 로드
+ ; install.packages("readxl")
+ ; library(readxl)
+3) 자료 불러오기
+ 가)머리글행이 있는 경우
+ ; df_exam <- read_excel("excel_exam.xlsx") # 엑셀 파일을 불러와 df_exam에 할당 ; 폴더에 같이 있을 때
+ ; df_exam <- read_excel("C:/easy_r/excel_exam.xlsx") ; 특정 폴더 지정
+ 나)머리글행이 있는 경우
+ ; df_exam_novar <- read_excel("excel_exam_novar.xlsx",col_names = F) # 머리글행 없는 경우, col_names = F 로 없음 표시
+ 다)여러 시트인 경우
+ ; df_exam_sheet <- read_excel("excel_exam_sheet.xlsx", sheet=3) # 여러 시트인 경우 세번째 시트 호출
+ 라)csv 파일 불러오기
+ ; df_csv_exam <- read.csv("csv_exam.csv") 
+ ; df_csv_exam <- read.csv("csv_exam.csv", stringsAsFactors = F) # 문자가 들어있는 파일 불러올 때는 stringsAsFactors
+ 4) 자료 저장하기
+ 
