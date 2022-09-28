@@ -78,7 +78,9 @@
  ; df_midterm <- readRDS("df_midterm.rds") #rds형식 data frame 불러오기
  라)rda 형식 파일 불러오기
  ; load("df_midterm.rda")
- 
+ 마)패키지에 내장된 데이터 불러오기
+ ; mpg <- as.data.frame(ggplot2::mpg) #ggplot2의 mpg 데이터를 df 형태로 불러오기 ; install.packages("ggplot2") 선행 필요
+
  4) 자료 저장하기
  ; write.csv(df_midterm, file="df_midterm.csv") #csv로 저장하기
  ; saveRDS(df_midterm, file="df_midterm.rds") #rds로 저장하기
